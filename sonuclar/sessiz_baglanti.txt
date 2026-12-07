@@ -1,0 +1,2 @@
+sessiz bağlantı yokken: HTTP/1.0 200 OK (5 ms)
+5 sessiz bağlantı açıkken: HTTP/1.0 200 OK (2 ms)

@@ -7,7 +7,7 @@ klasik,ec256,1.2,devam,1,1,I->S,517
 klasik,ec256,1.2,devam,1,2,S->I,141
 klasik,ec256,1.2,devam,1,3,I->S,51
 klasik,ec256,1.3,tam,1,1,I->S,246
-klasik,ec256,1.3,tam,1,2,S->I,1237
+klasik,ec256,1.3,tam,1,2,S->I,1235
 klasik,ec256,1.3,tam,1,3,I->S,80
 klasik,ec256,1.3,tam,1,4,S->I,510
 klasik,ec256,1.3,devam,1,1,I->S,517

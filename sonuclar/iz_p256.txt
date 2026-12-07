@@ -5,11 +5,8 @@ istemci -> sunucu  ClientHello          359
 sunucu -> istemci  ChangeCipherSpec     1
 sunucu -> istemci  ServerHello          155
 sunucu -> istemci  EncryptedExtensions  6
-sunucu -> istemci  Certificate          879
+sunucu -> istemci  Certificate          878
 sunucu -> istemci  CertificateVerify    79
 sunucu -> istemci  Finished             52
 istemci -> sunucu  Finished             52
-sunucu -> istemci  NewSessionTicket     233
-sunucu -> istemci  NewSessionTicket     233
-sunucu -> istemci  Alert(close_notify)  2
 istemci -> sunucu  Alert(close_notify)  2

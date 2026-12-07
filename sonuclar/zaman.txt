@@ -1,5 +1,5 @@
 3.14.4 OpenSSL 3.5.5 27 Jan 2026 | tek yön gecikme 25 ms, RTT 50 ms, 15 tekrar, medyan
-TLS 1.2 tam              TCP    0.1 ms | TLS  102.6 ms (2.1 RTT) | ilk bayta kadar  153.5 ms (3.1 RTT)
-TLS 1.2 oturum devamı    TCP    0.1 ms | TLS   51.1 ms (1.0 RTT) | ilk bayta kadar  101.9 ms (2.0 RTT)
-TLS 1.3 tam              TCP    0.1 ms | TLS   51.9 ms (1.0 RTT) | ilk bayta kadar  103.0 ms (2.1 RTT)
-TLS 1.3 oturum devamı    TCP    0.1 ms | TLS   52.0 ms (1.0 RTT) | ilk bayta kadar  103.4 ms (2.1 RTT)
+TLS 1.2 tam              TCP    0.1 ms | TLS  102.6 ms (2.1 RTT) | ilk bayta kadar  153.3 ms (3.1 RTT)
+TLS 1.2 oturum devamı    TCP    0.1 ms | TLS   51.2 ms (1.0 RTT) | ilk bayta kadar  102.1 ms (2.0 RTT)
+TLS 1.3 tam              TCP    0.1 ms | TLS   51.8 ms (1.0 RTT) | ilk bayta kadar  102.9 ms (2.1 RTT)
+TLS 1.3 oturum devamı    TCP    0.1 ms | TLS   51.9 ms (1.0 RTT) | ilk bayta kadar  103.1 ms (2.1 RTT)

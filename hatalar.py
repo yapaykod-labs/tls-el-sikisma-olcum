@@ -25,27 +25,37 @@ def istemci_ctx(ca=f"{K}/kok.crt", maksimum=None):
     return ctx
 
 
+def hata_metni(e):
+    if isinstance(e, ssl.SSLCertVerificationError):
+        return f"{type(e).__name__}: {e.verify_message} (kod {e.verify_code})"
+    return f"{type(e).__name__}: {e.reason}"
+
+
 def dene(baslik, s_ctx, i_ctx, ad="localhost"):
     a, b, c, d = ssl.MemoryBIO(), ssl.MemoryBIO(), ssl.MemoryBIO(), ssl.MemoryBIO()
     ist = i_ctx.wrap_bio(a, b, server_hostname=ad)
     sun = s_ctx.wrap_bio(c, d, server_side=True)
+    hatalar = {}
     print(f"--- {baslik}")
-    try:
-        for _ in range(10):
-            for taraf in (ist, sun):
-                try:
-                    taraf.do_handshake()
-                except ssl.SSLWantReadError:
-                    pass
-                c.write(b.read())
-                a.write(d.read())
-            if ist.version() and sun.version():
-                break
+    for _ in range(10):
+        for taraf, adi in ((ist, "istemci"), (sun, "sunucu")):
+            if adi in hatalar:
+                continue
+            try:
+                taraf.do_handshake()
+            except ssl.SSLWantReadError:
+                pass
+            except ssl.SSLError as e:      # hatayı hangi uç üretti, ayrı kaydet
+                hatalar[adi] = e
+            c.write(b.read())               # istemciden sunucuya
+            a.write(d.read())               # sunucudan istemciye (uyarılar dahil)
+        if (ist.version() and sun.version()) or len(hatalar) == 2:
+            break
+    if not hatalar:
         print(f"    bağlandı: {ist.version()}, doğrulama modu: {i_ctx.verify_mode.name}")
-    except ssl.SSLCertVerificationError as e:
-        print(f"    {type(e).__name__}: {e.verify_message} (kod {e.verify_code})")
-    except ssl.SSLError as e:
-        print(f"    {type(e).__name__}: {e.reason}")
+    for adi in ("istemci", "sunucu"):
+        if adi in hatalar:
+            print(f"    {adi}: {hata_metni(hatalar[adi])}")
 
 
 print(sys.version.split()[0], ssl.OPENSSL_VERSION)

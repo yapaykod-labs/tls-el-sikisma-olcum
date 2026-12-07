@@ -1,0 +1,1 @@
+3.14.4 linux asyncio.sleep(0.025): medyan 25.2 ms, en az 25.1, en çok 25.3

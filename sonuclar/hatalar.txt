@@ -2,18 +2,24 @@
 --- 1) Doğru kurulum
     bağlandı: TLSv1.3, doğrulama modu: CERT_REQUIRED
 --- 2) İstemci kök CA'yı tanımıyor (sistem deposu)
-    SSLCertVerificationError: unable to get local issuer certificate (kod 20)
+    istemci: SSLCertVerificationError: unable to get local issuer certificate (kod 20)
+    sunucu: SSLError: TLSV1_ALERT_UNKNOWN_CA
 --- 3) Sunucu ara sertifikayı göndermiyor
-    SSLCertVerificationError: unable to get local issuer certificate (kod 20)
+    istemci: SSLCertVerificationError: unable to get local issuer certificate (kod 20)
+    sunucu: SSLError: TLSV1_ALERT_UNKNOWN_CA
 --- 4) Yanlış ad ile bağlanma
-    SSLCertVerificationError: Hostname mismatch, certificate is not valid for 'api.localhost'. (kod 62)
+    istemci: SSLCertVerificationError: Hostname mismatch, certificate is not valid for 'api.localhost'. (kod 62)
+    sunucu: SSLError: SSLV3_ALERT_BAD_CERTIFICATE
 --- 5) SAN alanı olmayan sertifika (CN=localhost)
     bağlandı: TLSv1.3, doğrulama modu: CERT_REQUIRED
 --- 5b) Aynı sertifika, CN'ye geri dönüş kapalı
-    SSLCertVerificationError: Hostname mismatch, certificate is not valid for 'localhost'. (kod 62)
+    istemci: SSLCertVerificationError: Hostname mismatch, certificate is not valid for 'localhost'. (kod 62)
+    sunucu: SSLError: SSLV3_ALERT_BAD_CERTIFICATE
 --- 6) Süresi dolmuş sertifika
-    SSLCertVerificationError: certificate has expired (kod 10)
+    istemci: SSLCertVerificationError: certificate has expired (kod 10)
+    sunucu: SSLError: SSLV3_ALERT_CERTIFICATE_EXPIRED
 --- 7) Sürüm uyuşmazlığı (sunucu en az 1.3, istemci en fazla 1.2)
-    SSLError: UNSUPPORTED_PROTOCOL
+    istemci: SSLError: TLSV1_ALERT_PROTOCOL_VERSION
+    sunucu: SSLError: UNSUPPORTED_PROTOCOL
 --- 8) Doğrulama kapalı + süresi dolmuş sertifika + yanlış ad
     bağlandı: TLSv1.3, doğrulama modu: CERT_NONE

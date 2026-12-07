@@ -1,0 +1,10 @@
+## Sürümler (istemcide eski sürümlere izin verilerek: @SECLEVEL=0)
+tls1: ret (alert protocol version)
+tls1_1: ret (alert protocol version)
+tls1_2: kabul
+tls1_3: kabul
+## TLS 1.2 CBC takımı (ECDHE ama AEAD değil)
+Cipher is ECDHE-ECDSA-AES128-SHA256
+## TLS 1.2 AEAD takımı
+Cipher is ECDHE-ECDSA-AES128-GCM-SHA256
+## Doğrulama özeti

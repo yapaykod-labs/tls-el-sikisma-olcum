@@ -1,12 +1,12 @@
 3.14.4 OpenSSL 3.5.5 27 Jan 2026
 
 == sertifika: ec256
-TLS 1.2 tam                  TLSv1.2  devam=False tur=2  istemci=  302 B  sunucu= 1321 B
-                             I->S:209  S->I:1079  I->S:93  S->I:242
+TLS 1.2 tam                  TLSv1.2  devam=False tur=2  istemci=  302 B  sunucu= 1319 B
+                             I->S:209  S->I:1077  I->S:93  S->I:242
 TLS 1.2 oturum devamı        TLSv1.2  devam=True  tur=1  istemci=  568 B  sunucu=  141 B
                              I->S:517  S->I:141  I->S:51
-TLS 1.3 tam                  TLSv1.3  devam=False tur=1  istemci= 1558 B  sunucu= 2835 B
-                             I->S:1478  S->I:2325  I->S:80  S->I:510
+TLS 1.3 tam                  TLSv1.3  devam=False tur=1  istemci= 1558 B  sunucu= 2833 B
+                             I->S:1478  S->I:2323  I->S:80  S->I:510
 TLS 1.3 oturum devamı        TLSv1.3  devam=True  tur=1  istemci= 1829 B  sunucu= 1584 B
                              I->S:1749  S->I:1329  I->S:80  S->I:255
 

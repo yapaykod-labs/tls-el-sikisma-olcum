@@ -3,7 +3,15 @@
 # Kullanım: ./sertifika.sh <tur>   tur: ec256 | rsa2048 | rsa4096
 set -euo pipefail
 tur="${1:-ec256}"
+case "$tur" in
+  ec256|rsa2048|rsa4096) ;;
+  *) echo "bilinmeyen tür: $tur (ec256 | rsa2048 | rsa4096)" >&2; exit 1 ;;
+esac
 klasor="sertifikalar/$tur"
+if [ -e "$klasor/kok.key" ]; then
+  echo "$klasor zaten var, üzerine yazmıyorum; yeniden üretmek için klasörü elle sil" >&2
+  exit 1
+fi
 mkdir -p "$klasor"
 cd "$klasor"
 
@@ -39,5 +47,6 @@ openssl x509 -req -in sunucu.csr -CA ara.crt -CAkey ara.key -CAcreateserial \
 
 # Sunucunun göndereceği zincir: önce kendi sertifikası, sonra ara CA
 cat sunucu.crt ara.crt > zincir.crt
-rm -f ./*.csr ./*.srl
+rm -f sunucu.csr ara.csr kok.srl ara.srl
+chmod 600 ./*.key
 openssl verify -CAfile kok.crt -untrusted ara.crt sunucu.crt
