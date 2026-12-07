@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Üretilen sertifikalar ve özel anahtarlar depoya girmez
+sertifikalar/

@@ -1,0 +1,2 @@
+# Ek paket gerekmez: yalnızca Python standart kütüphanesi (ssl, asyncio, socket).
+# Denenen sürümler: Python 3.14.4 + OpenSSL 3.5.5, Python 3.12.10 + OpenSSL 3.0.16

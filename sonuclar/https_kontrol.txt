@@ -1,0 +1,20 @@
+## curl ile istek
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.14.4
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Content-Type: text/plain; charset=utf-8
+Content-Length: 42
+
+merhaba, TLSv1.3 / TLS_AES_256_GCM_SHA384
+## Eski sürümler reddediliyor mu?
+tls1: ret
+tls1_1: ret
+tls1_2: kabul
+tls1_3: kabul
+## Zayıf bir TLS 1.2 takımı (RSA anahtar değişimi, ileri gizlilik yok)
+handshake failure
+## Doğrulama özeti
+Negotiated TLS1.3 group: X25519MLKEM768
+Protocol: TLSv1.3
+Verification: OK
+Verify return code: 0 (ok)

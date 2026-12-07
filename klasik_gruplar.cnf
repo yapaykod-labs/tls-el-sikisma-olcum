@@ -1,0 +1,12 @@
+# OpenSSL'in varsayılan anahtar paylaşım gruplarını X25519 ve P-256 yapar (hibrit ML-KEM grubu yok).
+# Kullanım: OPENSSL_CONF=klasik_gruplar.cnf python3 -I ucuslar.py
+openssl_conf = varsayilan
+
+[varsayilan]
+ssl_conf = ssl_ayar
+
+[ssl_ayar]
+system_default = grup_ayar
+
+[grup_ayar]
+Groups = X25519:P-256

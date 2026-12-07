@@ -1,0 +1,31 @@
+3.14.4 OpenSSL 3.5.5 27 Jan 2026
+
+== sertifika: ec256
+TLS 1.2 tam                  TLSv1.2  devam=False tur=2  istemci=  296 B  sunucu= 1320 B
+                             I->S:203  S->I:1078  I->S:93  S->I:242
+TLS 1.2 oturum devamı        TLSv1.2  devam=True  tur=1  istemci=  568 B  sunucu=  141 B
+                             I->S:517  S->I:141  I->S:51
+TLS 1.3 tam                  TLSv1.3  devam=False tur=1  istemci=  326 B  sunucu= 1746 B
+                             I->S:246  S->I:1236  I->S:80  S->I:510
+TLS 1.3 oturum devamı        TLSv1.3  devam=True  tur=1  istemci=  597 B  sunucu=  496 B
+                             I->S:517  S->I:241  I->S:80  S->I:255
+
+== sertifika: rsa2048
+TLS 1.2 tam                  TLSv1.2  devam=False tur=2  istemci=  296 B  sunucu= 2296 B
+                             I->S:203  S->I:2054  I->S:93  S->I:242
+TLS 1.2 oturum devamı        TLSv1.2  devam=True  tur=1  istemci=  568 B  sunucu=  141 B
+                             I->S:517  S->I:141  I->S:51
+TLS 1.3 tam                  TLSv1.3  devam=False tur=1  istemci=  326 B  sunucu= 2723 B
+                             I->S:246  S->I:2213  I->S:80  S->I:510
+TLS 1.3 oturum devamı        TLSv1.3  devam=True  tur=1  istemci=  597 B  sunucu=  496 B
+                             I->S:517  S->I:241  I->S:80  S->I:255
+
+== sertifika: rsa4096
+TLS 1.2 tam                  TLSv1.2  devam=False tur=2  istemci=  296 B  sunucu= 3576 B
+                             I->S:203  S->I:3334  I->S:93  S->I:242
+TLS 1.2 oturum devamı        TLSv1.2  devam=True  tur=1  istemci=  568 B  sunucu=  141 B
+                             I->S:517  S->I:141  I->S:51
+TLS 1.3 tam                  TLSv1.3  devam=False tur=1  istemci=  326 B  sunucu= 4003 B
+                             I->S:246  S->I:3493  I->S:80  S->I:510
+TLS 1.3 oturum devamı        TLSv1.3  devam=True  tur=1  istemci=  597 B  sunucu=  496 B
+                             I->S:517  S->I:241  I->S:80  S->I:255

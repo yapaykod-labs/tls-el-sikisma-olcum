@@ -1,0 +1,452 @@
+[
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.2",
+  "senaryo": "tam",
+  "tur": 2,
+  "ucus": 1,
+  "yon": "I->S",
+  "bayt": 209
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.2",
+  "senaryo": "tam",
+  "tur": 2,
+  "ucus": 2,
+  "yon": "S->I",
+  "bayt": 1077
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.2",
+  "senaryo": "tam",
+  "tur": 2,
+  "ucus": 3,
+  "yon": "I->S",
+  "bayt": 93
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.2",
+  "senaryo": "tam",
+  "tur": 2,
+  "ucus": 4,
+  "yon": "S->I",
+  "bayt": 242
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.2",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 1,
+  "yon": "I->S",
+  "bayt": 517
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.2",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 2,
+  "yon": "S->I",
+  "bayt": 141
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.2",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 3,
+  "yon": "I->S",
+  "bayt": 51
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.3",
+  "senaryo": "tam",
+  "tur": 1,
+  "ucus": 1,
+  "yon": "I->S",
+  "bayt": 1478
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.3",
+  "senaryo": "tam",
+  "tur": 1,
+  "ucus": 2,
+  "yon": "S->I",
+  "bayt": 2326
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.3",
+  "senaryo": "tam",
+  "tur": 1,
+  "ucus": 3,
+  "yon": "I->S",
+  "bayt": 80
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.3",
+  "senaryo": "tam",
+  "tur": 1,
+  "ucus": 4,
+  "yon": "S->I",
+  "bayt": 510
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.3",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 1,
+  "yon": "I->S",
+  "bayt": 1749
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.3",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 2,
+  "yon": "S->I",
+  "bayt": 1329
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.3",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 3,
+  "yon": "I->S",
+  "bayt": 80
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "ec256",
+  "tls": "1.3",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 4,
+  "yon": "S->I",
+  "bayt": 255
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.2",
+  "senaryo": "tam",
+  "tur": 2,
+  "ucus": 1,
+  "yon": "I->S",
+  "bayt": 209
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.2",
+  "senaryo": "tam",
+  "tur": 2,
+  "ucus": 2,
+  "yon": "S->I",
+  "bayt": 2054
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.2",
+  "senaryo": "tam",
+  "tur": 2,
+  "ucus": 3,
+  "yon": "I->S",
+  "bayt": 93
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.2",
+  "senaryo": "tam",
+  "tur": 2,
+  "ucus": 4,
+  "yon": "S->I",
+  "bayt": 242
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.2",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 1,
+  "yon": "I->S",
+  "bayt": 517
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.2",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 2,
+  "yon": "S->I",
+  "bayt": 141
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.2",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 3,
+  "yon": "I->S",
+  "bayt": 51
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.3",
+  "senaryo": "tam",
+  "tur": 1,
+  "ucus": 1,
+  "yon": "I->S",
+  "bayt": 1478
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.3",
+  "senaryo": "tam",
+  "tur": 1,
+  "ucus": 2,
+  "yon": "S->I",
+  "bayt": 3301
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.3",
+  "senaryo": "tam",
+  "tur": 1,
+  "ucus": 3,
+  "yon": "I->S",
+  "bayt": 80
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.3",
+  "senaryo": "tam",
+  "tur": 1,
+  "ucus": 4,
+  "yon": "S->I",
+  "bayt": 510
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.3",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 1,
+  "yon": "I->S",
+  "bayt": 1749
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.3",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 2,
+  "yon": "S->I",
+  "bayt": 1329
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.3",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 3,
+  "yon": "I->S",
+  "bayt": 80
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa2048",
+  "tls": "1.3",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 4,
+  "yon": "S->I",
+  "bayt": 255
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.2",
+  "senaryo": "tam",
+  "tur": 2,
+  "ucus": 1,
+  "yon": "I->S",
+  "bayt": 209
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.2",
+  "senaryo": "tam",
+  "tur": 2,
+  "ucus": 2,
+  "yon": "S->I",
+  "bayt": 3334
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.2",
+  "senaryo": "tam",
+  "tur": 2,
+  "ucus": 3,
+  "yon": "I->S",
+  "bayt": 93
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.2",
+  "senaryo": "tam",
+  "tur": 2,
+  "ucus": 4,
+  "yon": "S->I",
+  "bayt": 242
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.2",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 1,
+  "yon": "I->S",
+  "bayt": 517
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.2",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 2,
+  "yon": "S->I",
+  "bayt": 141
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.2",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 3,
+  "yon": "I->S",
+  "bayt": 51
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.3",
+  "senaryo": "tam",
+  "tur": 1,
+  "ucus": 1,
+  "yon": "I->S",
+  "bayt": 1478
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.3",
+  "senaryo": "tam",
+  "tur": 1,
+  "ucus": 2,
+  "yon": "S->I",
+  "bayt": 4581
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.3",
+  "senaryo": "tam",
+  "tur": 1,
+  "ucus": 3,
+  "yon": "I->S",
+  "bayt": 80
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.3",
+  "senaryo": "tam",
+  "tur": 1,
+  "ucus": 4,
+  "yon": "S->I",
+  "bayt": 510
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.3",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 1,
+  "yon": "I->S",
+  "bayt": 1749
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.3",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 2,
+  "yon": "S->I",
+  "bayt": 1329
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.3",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 3,
+  "yon": "I->S",
+  "bayt": 80
+ },
+ {
+  "gruplar": "varsayilan",
+  "sertifika": "rsa4096",
+  "tls": "1.3",
+  "senaryo": "devam",
+  "tur": 1,
+  "ucus": 4,
+  "yon": "S->I",
+  "bayt": 255
+ }
+]
